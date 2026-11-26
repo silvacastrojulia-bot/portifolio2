@@ -13,10 +13,10 @@ function sorte(){
     if(num > 50){
         contasorte++;
 
-        mostrar.innerHTML = `<p>SORTE: ${contasorte}</p><img src="https://play-lh.googleusercontent.com/CmPIAmr2jtj6jc0FlllNUHXSvuozU5_KoeT0QyIV4gl-39wpf54AHn-v60RaaYgBvLmj_nKq7yFwXloNJyQM0A=w240-h480-rw">`;
+        mostrar.innerHTML = `<p>SORTE: ${contasorte} <p>AZAR: ${contaazar}<p></p><img src="https://play-lh.googleusercontent.com/CmPIAmr2jtj6jc0FlllNUHXSvuozU5_KoeT0QyIV4gl-39wpf54AHn-v60RaaYgBvLmj_nKq7yFwXloNJyQM0A=w240-h480-rw">`;
     }else{
         contaazar++;
 
-        mostrar.innerHTML = `<p>AZAR: ${contaazar}</p><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxI0nC1gB0HxujC_9BB8brjoLnzcXihYMpSHSXlKeILwZI9QGqhYwJKiko&s=10">`;
+        mostrar.innerHTML = `<p>AZAR: ${contaazar} <p>SORTE: ${contasorte}<p></p><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxI0nC1gB0HxujC_9BB8brjoLnzcXihYMpSHSXlKeILwZI9QGqhYwJKiko&s=10">`;
     }
 }
